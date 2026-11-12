@@ -3,6 +3,7 @@
 // import reactLogo from './assets/react.svg'
 // import viteLogo from './assets/vite.svg'
 import './App.css'
+import {useState} from 'react'
 import profileImage from './assets/GameIcon.png'
 
 type ReportKind = "bug" | "feature";
