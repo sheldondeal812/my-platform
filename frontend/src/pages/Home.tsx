@@ -1,4 +1,4 @@
-import React, {useState} from 'react'
+import {useState} from 'react'
 import profileImage from '../assets/GameIcon.png';
 import {useNavigate} from "react-router";
 
