@@ -12,7 +12,6 @@ function App(){
         <Route path="/habits" element={<Habits />} />
       </Routes>
     </BrowserRouter>
-  
   );
 }
 
