@@ -78,6 +78,7 @@ function Home() {
           ))}
         </ul>
         <button onClick={() => navigate("/Habits")}>Habits App</button>
+        <button onClick={() => navigate("/Sudoku")}>Sudoku</button>
 
 
       </section>
