@@ -1,0 +1,112 @@
+.gridContainer {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+    max-width: 100vw;
+    align-self: center;
+}
+.gridItem {
+        aspect-ratio: 1 / 1;
+        background-color: #e2e8f0;
+        color: #e00404;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-weight: bold;
+        border-radius: 3px;
+}
+.boardGrid {
+        display: grid;
+        grid-template-columns: repeat(9, 1fr);
+        grid-template-rows: repeat(9, 1fr);
+        align-self: center;
+        border: 2px solid #334155;
+        background-color: #ffffff;
+    }
+.boardCell {
+        box-sizing: border-box;
+        width: 100%;
+        height: 100%;
+        min-width: 100%;
+        min-height: 100%;
+        aspect-ratio: 1 / 1;
+        overflow: hidden;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-weight: bold;
+        font-size: 1.75rem;
+        cursor: pointer;
+        user-select: none;
+        background-color: #ffffff;
+        color: #2563eb;
+        border-right: 1px solid #cbd5e1;
+        border-bottom: 1px solid #cbd5e1;
+    }
+.threeColumnGrid {
+        display: grid;
+        grid-template-columns: 1fr 2fr 1fr;
+        gap: 16px;
+        min-height: 100vh;
+    }
+.notesGrid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        grid-template-columns: repeat(3, 1fr);
+        width: 100%;
+        height: 100%;
+        padding: 2px;
+        box-sizing: border-box as const
+    }
+.noteItem {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 0.65rem;
+        font-weight: normal;
+        color: #475569;
+        line-height: 1;
+    }
+.modeButton {
+        padding: 10px 12px;
+        border: none;
+        border-radius: 4px;
+        font-weight: bold;
+        cursor: pointer;
+    }
+.leftColumn {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 12px;
+        align-self: center;
+    }
+.glowButton {
+        padding: 12px 24px;
+        font-size: 16px;
+        color: #fff;
+        background-color: #111;
+        border: 1px solid #3b82f6;
+        border-radius: 8px;
+        cursor: pointer;
+        animation: pulseGlow 2s infinite alternate ease-in-out;
+    }
+@keyframes pulseGlow {
+        0% {
+        box-shadow: 0 0 10px rgba(59, 130, 246, 0.4),
+                0 0 20px rgba(59, 130, 246, 0.2);
+        }
+        100% {
+            box-shadow: 0 0 20px rgba(59, 130, 246, 0.8),
+                        0 0 40px rgba(59, 130, 246, 0.5);
+        }
+}
+@keyframes pulse{
+    0%, 100% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.1);
+    }
+}
