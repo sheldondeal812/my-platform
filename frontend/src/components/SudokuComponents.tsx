@@ -4,6 +4,7 @@ import type { ReactNode, MouseEventHandler } from "react";
 
 const inputCells = Array.from({length: 9}, (_, index) => index + 1);
 
+// eslint-disable-next-line react-refresh/only-export-components
 export function getConflictIndices(board: (number | null)[]): Set<number> {
     const conflicts = new Set<number>();
 
